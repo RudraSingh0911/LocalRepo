@@ -1,33 +1,26 @@
-# LocalRepo
+# LocalRepo 🚀
 
 Welcome to my first web development project!
 
 ## About
-This is a beginner-friendly project created to practice HTML and CSS.
+This is my beginner project where I am learning HTML, CSS, Git and GitHub.
 
 ## Technologies Used
-- HTML5
-- CSS3
+- HTML
+- CSS
+
+## Project Files
+- `index.html` – Main webpage
+- `style.css` – CSS styling
+- `Readme.md` – Project documentation
 
 ## Features
-- Basic HTML webpage
+- Basic webpage structure
 - CSS styling
-- Paragraph text styling
-
-## Project Structure
-```text
-LocalRepo/
-│
-├── index.html
-├── style.css
-└── README.md
-```
+- Text color customization
 
 ## Author
 **Rudra Singh**
 
-## Learning Goals
-- Learn HTML and CSS
-- Understand Git and GitHub
-- Practice version control
-- Build web development projects
+---
+⭐ My journey into web development starts here!
